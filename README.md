@@ -1,2 +1,2 @@
-# LSO6-GRUPO08
+# LSO6-GRUPO07
 Fernandez camila y mika Figueroa
