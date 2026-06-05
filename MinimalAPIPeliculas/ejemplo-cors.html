@@ -1,0 +1,24 @@
+<DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-s"/>
+        <title></title>
+    </head>
+    <body>
+        <h1>Prueba CORS del web API (presionar F12)</h1>
+        <script>
+            const urlWebAPI= 'URL ';
+            consumurlWebAPI();
+            async function consumirWebAPI() {
+                const respuesta = await fetch(urlWebAPI, {
+                method: 'GET' ,
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            });
+            const json = await respuesta.json();
+            console.log(json);
+        }
+        </script>
+    </body>
+</html>
